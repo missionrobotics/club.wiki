@@ -24,3 +24,7 @@ Facilities graciously provided by Maker Media Labs!
 
 # Date
 Every weekend, Saturday 12pm - ???
+
+# Liability Waiver
+
+https://github.com/missionrobotics/club/blob/master/Access_Acknowledgement_and_Liability_Release.pdf
