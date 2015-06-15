@@ -18,3 +18,12 @@ Interests: Robotics, Electronics
 Background: Computer Science, Javascript, Web
 Currently: Making robots fall over and run into things.
 ```
+
+```
+Andy Brown
+Twitter: https://twitter.com/ambrwn
+Facebook: https://www.facebook.com/a52a2a
+Interests: Drones, Rockets, Robotics, 
+Background: Financial services, iOS development, Drone stuff
+Currently: Trying to 3D Print a quad copter.
+```
